@@ -9,10 +9,11 @@ export default function Hero() {
     <section className="relative h-screen flex items-center justify-center overflow-hidden">
       <div className="absolute inset-0 w-full h-full">
         <img 
-          src="/hero-bg.webp" 
+          src="https://i.postimg.cc/z5FQXLd8/Gemini-Generated-Image-lxe74wlxe74wlxe7-(1).png" 
           alt="Marina Delta Lagoons Chalet"
           className="w-full h-full object-cover"
           style={{ filter: "brightness(0.9) contrast(1.15) saturate(1.2)" }}
+          referrerPolicy="no-referrer"
         />
         
         <div className="absolute inset-0 bg-gradient-to-b from-navy/70 via-navy/40 to-navy/80 mix-blend-multiply"></div>

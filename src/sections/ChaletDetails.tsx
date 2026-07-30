@@ -166,7 +166,7 @@ export default function ChaletDetails() {
           >
             <div className="grid grid-cols-2 gap-3 sm:gap-6 w-full">
               {/* Video 1: Rooms */}
-              <VideoCard src="/chalet-video.mp4" label="Inside Rooms" />
+              <VideoCard src="public/chalet-video.40.16 AM.mp4" label="Inside Rooms" />
 
               {/* Video 2: Balcony View */}
               <VideoCard src="/my-balcony-video.mp4" label="Balcony View" />

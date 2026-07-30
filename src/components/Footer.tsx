@@ -65,6 +65,23 @@ export default function Footer() {
 
       <div className="max-w-7xl mx-auto px-6 md:px-12 pt-8 flex flex-col md:flex-row justify-between items-center text-xs font-bold tracking-widest uppercase text-navy/50">
         <p>&copy; {new Date().getFullYear()} Marina Delta Lagoons. All rights reserved.</p>
+        
+        <div className="flex items-center space-x-2 mt-4 md:mt-0">
+          <span className="relative flex h-2.5 w-2.5">
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+            <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+          </span>
+          <span>Website Built by:</span>
+          <a 
+            href="https://built-by-salah.vercel.app/" 
+            target="_blank" 
+            rel="noreferrer" 
+            className="text-navy hover:text-gold transition-colors underline underline-offset-4 lowercase"
+          >
+            BuiltBySalah
+          </a>
+        </div>
+
         <div className="flex space-x-6 mt-4 md:mt-0">
           <a href="#" className="hover:text-gold transition-colors rtl:ml-6">Privacy Policy</a>
           <a href="#" className="hover:text-gold transition-colors">Terms of Service</a>

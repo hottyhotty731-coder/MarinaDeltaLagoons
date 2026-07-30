@@ -47,13 +47,12 @@ export default function Gallery() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 auto-rows-[250px] md:auto-rows-[300px]">
           {photos.map((photo, index) => {
-            // Create a bento box layout
             let colSpan = "md:col-span-1";
             let rowSpan = "md:row-span-1";
             
             if (index === 0) {
               colSpan = "md:col-span-2";
-              rowSpan = "md:row-span-2"; // Big feature image
+              rowSpan = "md:row-span-2";
             } else if (index === 3) {
               colSpan = "md:col-span-1";
               rowSpan = "md:row-span-1"; 

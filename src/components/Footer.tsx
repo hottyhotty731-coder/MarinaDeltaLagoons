@@ -5,7 +5,6 @@ export default function Footer() {
     <footer className="bg-white text-navy/80 pt-20 pb-10 border-t border-sand/50">
       <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 border-b border-sand/50 pb-16">
         
-        {/* Brand */}
         <div className="space-y-6">
           <div className="flex items-center gap-2 group">
             <div className="w-8 h-8 rounded-full flex items-center justify-center bg-navy">
@@ -25,7 +24,6 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Quick Links */}
         <div>
           <h4 className="text-navy font-bold mb-6 uppercase tracking-[0.2em] text-[10px]">Explore</h4>
           <ul className="space-y-4 text-sm font-sans">
@@ -36,7 +34,6 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Contact */}
         <div>
           <h4 className="text-navy font-bold mb-6 uppercase tracking-[0.2em] text-[10px]">Contact & Location</h4>
           <ul className="space-y-4 text-sm font-sans">

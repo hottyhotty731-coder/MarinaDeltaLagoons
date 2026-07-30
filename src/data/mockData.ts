@@ -96,19 +96,27 @@ export const reviews = [
 
 export const faqs = [
   {
-    question: 'How do I reserve the chalet?',
-    answer: 'You can easily book directly with us by clicking the WhatsApp or Call button. You will receive immediate confirmation and details.',
+    question: 'الشاليه ف الدور الكام ؟',
+    answer: 'الدور التاني علوي',
   },
   {
-    question: 'What is your cancellation policy?',
-    answer: 'We offer full refunds for cancellations made in advance. Contact us directly on WhatsApp for flexible arrangements.',
+    question: 'موعد استلام الشاليه ؟',
+    answer: '١٢-١ الضهر',
   },
   {
-    question: 'Are pets allowed?',
-    answer: 'Please contact us prior to your arrival regarding pet policy details.',
+    question: 'موعد تسليم الشاليه ؟',
+    answer: '١٠ الصبح',
   },
   {
-    question: 'What are the standard check-in and check-out times?',
-    answer: 'Check-in is at 3:00 PM, and check-out is at 11:00 AM. Early check-in or late check-out can be arranged based on availability.',
+    question: 'الشاليه هحتاج اجيب حاجه ناقصه ؟',
+    answer: 'الشاليه مجهز بالكامل مش هتحتاج تجيب حاجه معاك',
+  },
+  {
+    question: 'الشاليه مكيف؟',
+    answer: 'نعم مكيف بالكامل',
+  },
+  {
+    question: 'الشاليه قريب من الاكوا ؟',
+    answer: 'الشاليه قريب جداً من الاكوا خطوتين',
   },
 ];

@@ -38,7 +38,6 @@ export default function Navbar() {
       </div>
       <div className={`transition-all duration-300 ${isScrolled ? 'py-4' : 'py-6'}`}>
         <div className="max-w-7xl mx-auto px-6 md:px-12 flex justify-between items-center">
-        {/* Logo */}
         <a href="#" className="flex items-center gap-2 group">
           <div className={`w-8 h-8 rounded-full flex items-center justify-center transition-colors duration-300 ${isScrolled ? 'bg-navy' : 'bg-white'}`}>
             <div className={`w-4 h-4 border-2 transform rotate-45 transition-colors duration-300 ${isScrolled ? 'border-white' : 'border-navy'}`}></div>
@@ -48,7 +47,6 @@ export default function Navbar() {
           </span>
         </a>
 
-        {/* Desktop Nav */}
         <div className="hidden lg:flex items-center gap-10">
           {navLinks.map((link) => (
             <a
@@ -65,17 +63,17 @@ export default function Navbar() {
             href="https://wa.me/201555770147"
             target="_blank"
             rel="noreferrer"
-            className={`px-8 py-3 rounded-full text-xs uppercase tracking-widest font-bold shadow-lg transition-all duration-300 hover:scale-105 ${
+            className={`relative overflow-hidden px-8 py-3 rounded-full text-xs uppercase tracking-widest font-bold shadow-lg transition-all duration-500 hover:scale-105 active:scale-95 flex items-center justify-center group ${
               isScrolled
-                ? 'bg-navy text-sand hover:bg-navy/90'
-                : 'bg-white text-navy hover:bg-white/90'
+                ? 'bg-navy text-white hover:shadow-[0_0_20px_rgba(26,46,68,0.4)]'
+                : 'bg-white text-navy hover:shadow-[0_0_20px_rgba(255,255,255,0.4)]'
             }`}
           >
-            Book Now
+            <div className={`absolute inset-0 scale-0 rounded-full group-hover:scale-150 transition-transform duration-700 ease-out z-0 ${isScrolled ? 'bg-white/10' : 'bg-black/10'}`}></div>
+            <span className="relative z-10">Book Now</span>
           </a>
         </div>
 
-        {/* Mobile Menu Toggle */}
         <button
           className="lg:hidden"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
@@ -90,7 +88,6 @@ export default function Navbar() {
       </div>
       </div>
 
-      {/* Mobile Nav */}
       <AnimatePresence>
         {isMobileMenuOpen && (
           <motion.div
@@ -120,9 +117,10 @@ export default function Navbar() {
               target="_blank"
               rel="noreferrer"
               onClick={() => setIsMobileMenuOpen(false)}
-              className="mt-8 px-8 py-3 bg-gold text-navy rounded-full text-lg font-medium"
+              className="mt-8 relative overflow-hidden px-10 py-4 bg-gold text-navy rounded-full text-lg font-medium shadow-lg hover:shadow-[0_0_20px_rgba(212,175,55,0.5)] transition-all duration-500 hover:scale-105 active:scale-95 group flex items-center justify-center"
             >
-              Book Now
+              <div className="absolute inset-0 bg-white/20 scale-0 rounded-full group-hover:scale-150 transition-transform duration-700 ease-out z-0"></div>
+              <span className="relative z-10">Book Now</span>
             </a>
           </motion.div>
         )}

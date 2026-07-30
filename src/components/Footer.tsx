@@ -1,4 +1,4 @@
-import { Facebook, Instagram, Twitter, MapPin, Phone } from 'lucide-react';
+import { Facebook, MapPin, Phone } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 
 export default function Footer() {
@@ -21,9 +21,15 @@ export default function Footer() {
             {t('hero.subtitle')}
           </p>
           <div className="flex space-x-4">
-            <a href="#" className="hover:text-gold transition-colors rtl:ml-4"><Instagram size={20} /></a>
-            <a href="#" className="hover:text-gold transition-colors rtl:ml-4"><Facebook size={20} /></a>
-            <a href="#" className="hover:text-gold transition-colors"><Twitter size={20} /></a>
+            <a 
+              href="https://www.facebook.com/share/1EHcgM2FoL/?mibextid=wwXIfr" 
+              target="_blank" 
+              rel="noreferrer" 
+              className="hover:text-gold transition-colors flex items-center gap-2 font-medium text-xs tracking-wider uppercase bg-navy/5 px-4 py-2 rounded-full"
+            >
+              <Facebook size={18} />
+              <span>Facebook</span>
+            </a>
           </div>
         </div>
 

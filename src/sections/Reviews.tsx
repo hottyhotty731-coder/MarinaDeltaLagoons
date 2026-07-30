@@ -9,7 +9,7 @@ import 'swiper/css/navigation';
 import { useLanguage } from '../contexts/LanguageContext';
 
 export default function Reviews() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
 
   return (
     <section id="reviews" className="py-24 bg-transparent overflow-hidden">
@@ -55,6 +55,8 @@ export default function Reviews() {
           className="relative"
         >
           <Swiper
+            key={language}
+            dir={language === 'ar' ? 'rtl' : 'ltr'}
             modules={[Autoplay, Pagination, Navigation]}
             spaceBetween={30}
             slidesPerView={1}

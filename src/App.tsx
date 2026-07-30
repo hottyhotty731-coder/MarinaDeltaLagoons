@@ -9,8 +9,11 @@ import FAQ from './sections/FAQ';
 import CTA from './sections/CTA';
 import Contact from './sections/Contact';
 import { MessageCircle } from 'lucide-react';
+import { useLanguage } from './contexts/LanguageContext';
 
 export default function App() {
+  const { t } = useLanguage();
+
   return (
     <div className="font-sans text-navy bg-sand-light min-h-screen">
       <Navbar />
@@ -38,8 +41,8 @@ export default function App() {
         <div className="absolute inset-0 bg-white/20 scale-0 rounded-full group-hover:scale-150 transition-transform duration-700 ease-out z-0"></div>
         <MessageCircle size={28} className="relative z-10" />
         <span className="absolute inset-0 rounded-full border-2 border-[#25D366] animate-ping opacity-75"></span>
-        <span className="absolute right-full mr-4 bg-white text-navy font-bold text-xs px-3 py-1.5 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none whitespace-nowrap">
-          Chat with us
+        <span className="absolute rtl:left-full rtl:right-auto rtl:ml-4 rtl:mr-0 ltr:right-full ltr:mr-4 bg-white text-navy font-bold text-xs px-3 py-1.5 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none whitespace-nowrap">
+          {t('app.chat')}
         </span>
       </a>
 
@@ -49,7 +52,7 @@ export default function App() {
         aria-label="Check FAQs"
       >
         <div className="absolute inset-0 bg-white/20 scale-0 rounded-full group-hover:scale-150 transition-transform duration-700 ease-out z-0"></div>
-        <span className="font-bold text-sm tracking-wide relative z-10">Most Asked Questions</span>
+        <span className="font-bold text-sm tracking-wide relative z-10">{t('app.faq')}</span>
         <span className="relative z-10 flex h-7 w-7 items-center justify-center rounded-full bg-navy text-gold font-bold text-sm transition-transform duration-300 group-hover:rotate-12 group-hover:scale-110 shadow-inner">
           ?
         </span>

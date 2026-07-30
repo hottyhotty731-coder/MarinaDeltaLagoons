@@ -5,8 +5,11 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay, Pagination } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/pagination';
+import { useLanguage } from '../contexts/LanguageContext';
 
 export default function Reviews() {
+  const { t } = useLanguage();
+
   return (
     <section id="reviews" className="py-24 bg-transparent overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
@@ -18,7 +21,7 @@ export default function Reviews() {
             className="flex items-center justify-center gap-4 mb-4"
           >
             <div className="h-px w-8 bg-gold hidden sm:block"></div>
-            <span className="uppercase text-gold text-[10px] tracking-[0.4em] font-bold">Guest Experiences</span>
+            <span className="uppercase text-gold text-[10px] tracking-[0.4em] font-bold">{t('reviews.title')}</span>
             <div className="h-px w-8 bg-gold hidden sm:block"></div>
           </motion.div>
           <motion.h2 
@@ -28,7 +31,7 @@ export default function Reviews() {
             transition={{ delay: 0.1 }}
             className="text-4xl md:text-5xl lg:text-[56px] font-serif text-navy mt-4 mb-4 font-light italic"
           >
-            Memories Made
+            {t('reviews.subtitle')}
           </motion.h2>
         </div>
 
@@ -61,7 +64,7 @@ export default function Reviews() {
             {reviews.map((review) => (
               <SwiperSlide key={review.id}>
                 <div className="bg-white p-8 rounded-[32px] h-full border border-sand/50 shadow-xl flex flex-col relative mt-8">
-                  <div className="absolute -top-6 left-8 bg-navy w-12 h-12 rounded-full flex items-center justify-center shadow-lg">
+                  <div className="absolute -top-6 left-8 rtl:right-8 rtl:left-auto bg-navy w-12 h-12 rounded-full flex items-center justify-center shadow-lg">
                     <Quote className="text-sand-light w-5 h-5 fill-sand-light" />
                   </div>
                   

@@ -2,9 +2,11 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { faqs } from '../data/mockData';
 import { ChevronDown } from 'lucide-react';
+import { useLanguage } from '../contexts/LanguageContext';
 
 export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const { t, language } = useLanguage();
 
   return (
     <section id="faq" className="py-24 bg-white">
@@ -16,7 +18,7 @@ export default function FAQ() {
             viewport={{ once: true }}
             className="text-4xl md:text-5xl lg:text-[56px] font-serif text-navy font-light italic"
           >
-            Frequently Asked Questions
+            {t('faq.title')}
           </motion.h2>
         </div>
 
@@ -32,9 +34,9 @@ export default function FAQ() {
             >
               <button
                 onClick={() => setOpenIndex(openIndex === index ? null : index)}
-                className="w-full px-8 py-6 flex justify-between items-center text-left focus:outline-none"
+                className="w-full px-8 py-6 flex justify-between items-center text-left focus:outline-none rtl:text-right"
               >
-                <span className="font-serif text-xl text-navy pr-4">{faq.question}</span>
+                <span className="font-serif text-xl text-navy pr-4 rtl:pr-0 rtl:pl-4">{language === 'en' ? faq.enQuestion : faq.question}</span>
                 <motion.div
                   animate={{ rotate: openIndex === index ? 180 : 0 }}
                   transition={{ duration: 0.3 }}
@@ -51,8 +53,8 @@ export default function FAQ() {
                     exit={{ height: 0, opacity: 0 }}
                     transition={{ duration: 0.3 }}
                   >
-                    <div className="px-8 pb-6 text-navy/70 leading-relaxed">
-                      {faq.answer}
+                    <div className="px-8 pb-6 text-navy/70 leading-relaxed rtl:text-right">
+                      {language === 'en' ? faq.enAnswer : faq.answer}
                     </div>
                   </motion.div>
                 )}

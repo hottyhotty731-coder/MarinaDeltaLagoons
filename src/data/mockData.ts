@@ -25,10 +25,10 @@ export const galleryImages = [
 ];
 
 export const amenitiesList = [
-  { id: 'ac', label: 'Air Conditioning', icon: 'wind' },
-  { id: 'kitchen', label: 'Chef Kitchen', icon: 'coffee' },
-  { id: 'tv', label: 'Smart Home & TV', icon: 'tv' },
-  { id: 'security', label: '24/7 Security', icon: 'shield' },
+  { id: 'ac', label: 'Air Conditioning', arLabel: 'تكييف هواء', icon: 'wind' },
+  { id: 'kitchen', label: 'Chef Kitchen', arLabel: 'مطبخ مجهز', icon: 'coffee' },
+  { id: 'tv', label: 'Smart Home & TV', arLabel: 'منزل ذكي وتلفاز', icon: 'tv' },
+  { id: 'security', label: '24/7 Security', arLabel: 'أمن على مدار الساعة', icon: 'shield' },
 ];
 
 export const reasonsList = [
@@ -64,59 +64,53 @@ export const reviews = [
   },
   {
     id: 4,
-    name: 'Youssef',
+    name: 'Ebtsam',
     rating: 5,
     review: 'بصراحه الشقه روعه وسعرها حلو جدا ومش هيبقي اخر تعامل',
   },
   {
     id: 5,
-    name: 'Omar',
+    name: 'Nahla',
     rating: 5,
     review: 'الشقه حلوه ونضيفه وتعامل المالك زوق بصراحه',
-  },
-  {
-    id: 6,
-    name: 'Khaled',
-    rating: 5,
-    review: 'The chalet is very clean, and all the furniture and appliances are brand new.',
-  },
-  {
-    id: 7,
-    name: 'Hany',
-    rating: 5,
-    review: 'Wonderful place, excellent price, and the host was extremely polite and helpful.',
-  },
-  {
-    id: 8,
-    name: 'Rami',
-    rating: 5,
-    review: 'Extremely clean and comfortable, perfectly equipped. Definitely not our last stay here!',
   },
 ];
 
 export const faqs = [
   {
     question: 'الشاليه ف الدور الكام ؟',
+    enQuestion: 'Which floor is the chalet on?',
     answer: 'الدور التاني علوي',
+    enAnswer: 'Second floor (upper)',
   },
   {
     question: 'موعد استلام الشاليه ؟',
+    enQuestion: 'Check-in time?',
     answer: '١٢-١ الضهر',
+    enAnswer: '12:00 PM - 1:00 PM',
   },
   {
     question: 'موعد تسليم الشاليه ؟',
+    enQuestion: 'Check-out time?',
     answer: '١٠ الصبح',
+    enAnswer: '10:00 AM',
   },
   {
     question: 'الشاليه هحتاج اجيب حاجه ناقصه ؟',
+    enQuestion: 'Do I need to bring anything?',
     answer: 'الشاليه مجهز بالكامل مش هتحتاج تجيب حاجه معاك',
+    enAnswer: 'The chalet is fully equipped, you don\'t need to bring anything.',
   },
   {
     question: 'الشاليه مكيف؟',
+    enQuestion: 'Is the chalet air-conditioned?',
     answer: 'نعم مكيف بالكامل',
+    enAnswer: 'Yes, fully air-conditioned.',
   },
   {
     question: 'الشاليه قريب من الاكوا ؟',
+    enQuestion: 'Is the chalet close to the aqua park?',
     answer: 'الشاليه قريب جداً من الاكوا خطوتين',
+    enAnswer: 'Yes, it is very close to the aqua park, just a few steps away.',
   },
 ];

@@ -1,4 +1,5 @@
 import { motion } from 'motion/react';
+import { useLanguage } from '../contexts/LanguageContext';
 
 const photos = [
   {
@@ -16,10 +17,48 @@ const photos = [
   {
     url: "https://i.postimg.cc/9Q5CrvBv/Whats-App-Image-2026-07-28-at-10-06-32-AM.jpg",
     alt: "Chalet Balcony View 2",
+  },
+  {
+    url: "https://i.postimg.cc/2yXSTGR5/Whats-App-Image-2026-07-30-at-1-57-55-PM.jpg",
+    alt: "Chalet View 5",
+  },
+  {
+    url: "https://i.postimg.cc/TYFPDtJk/Whats-App-Image-2026-07-30-at-1-57-55-PM-(1).jpg",
+    alt: "Chalet View 6",
+  },
+  {
+    url: "https://i.postimg.cc/HLCsSjKz/Whats-App-Image-2026-07-30-at-1-57-55-PM-(2).jpg",
+    alt: "Chalet View 7",
+  },
+  {
+    url: "https://i.postimg.cc/8P215jT2/Whats-App-Image-2026-07-30-at-1-57-55-PM-(3).jpg",
+    alt: "Chalet View 8",
+  },
+  {
+    url: "https://i.postimg.cc/T2Sx7p5c/Whats-App-Image-2026-07-30-at-1-57-56-PM.jpg",
+    alt: "Chalet View 9",
+  },
+  {
+    url: "https://i.postimg.cc/3RcsccNd/Whats-App-Image-2026-07-30-at-1-57-56-PM-(2).jpg",
+    alt: "Chalet View 10",
+  },
+  {
+    url: "https://i.postimg.cc/Y2J94X3n/Whats-App-Image-2026-07-30-at-1-57-56-PM-(3).jpg",
+    alt: "Chalet View 11",
+  },
+  {
+    url: "https://i.postimg.cc/8zbP0TV0/Whats-App-Image-2026-07-30-at-1-57-56-PM-(4).jpg",
+    alt: "Chalet View 12",
+  },
+  {
+    url: "https://i.postimg.cc/BvYZJNbH/Whats-App-Image-2026-07-30-at-1-57-56-PM-(5).jpg",
+    alt: "Chalet View 13",
   }
 ];
 
 export default function Gallery() {
+  const { t } = useLanguage();
+
   return (
     <section id="gallery" className="py-24 bg-sand/10">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
@@ -31,7 +70,7 @@ export default function Gallery() {
             className="flex items-center justify-center gap-4 mb-4"
           >
             <div className="h-px w-8 bg-gold hidden sm:block"></div>
-            <span className="uppercase text-gold text-[10px] tracking-[0.4em] font-bold">Photo Gallery</span>
+            <span className="uppercase text-gold text-[10px] tracking-[0.4em] font-bold">{t('gallery.title')}</span>
             <div className="h-px w-8 bg-gold hidden sm:block"></div>
           </motion.div>
           <motion.h2 
@@ -41,7 +80,7 @@ export default function Gallery() {
             transition={{ delay: 0.1 }}
             className="text-4xl md:text-5xl font-serif text-navy mt-4 mb-6 font-light italic"
           >
-            A Glimpse Inside
+            {t('gallery.subtitle')}
           </motion.h2>
         </div>
 
@@ -71,6 +110,7 @@ export default function Gallery() {
                   src={photo.url} 
                   alt={photo.alt} 
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  referrerPolicy="no-referrer"
                 />
                 <div className="absolute inset-0 bg-navy/10 group-hover:bg-transparent transition-colors duration-500"></div>
               </motion.div>
